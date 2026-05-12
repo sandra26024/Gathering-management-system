@@ -49,3 +49,10 @@ export const tasksApi = {
   updateStatus: (id, status) => api.put(`/tasks/${id}/status`, null, { params: { status } }),
   delete: (id) => api.delete(`/tasks/${id}`),
 };
+
+export const adminApi = {
+  getUsers: () => api.get('/admin/users'),
+  updateRole: (id, role) => api.put(`/admin/users/${id}/role`, null, { params: { role } }),
+  updateStatus: (id, status) => api.put(`/admin/users/${id}/status`, null, { params: { status } }),
+  deleteUser: (id) => api.delete(`/admin/users/${id}`),
+};
